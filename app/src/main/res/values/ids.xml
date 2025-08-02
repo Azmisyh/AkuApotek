@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tvDataPembelian" type="id" />
+    <item name="btnBackDataPembeli" type="id" />
+    <item name="btnKembali" type="id" />
+</resources>

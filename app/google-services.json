@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1025557761967",
+    "project_id": "aku-apoteker",
+    "storage_bucket": "aku-apoteker.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1025557761967:android:04934076ef5fbf516ca95a",
+        "android_client_info": {
+          "package_name": "com.example.akuapotik"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1025557761967-ill585nrncejj5n4g5dt6usqlh2s2e2m.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.akuapotik",
+            "certificate_hash": "e537a05a3c73c54daf2d4280056a0360eb476d92"
+          }
+        },
+        {
+          "client_id": "1025557761967-o4m3hgirite2v0qd61t8phbe4kgqbofv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5joVU60jez8BpJclatgmqWPndPnHKkRo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1025557761967-o4m3hgirite2v0qd61t8phbe4kgqbofv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
